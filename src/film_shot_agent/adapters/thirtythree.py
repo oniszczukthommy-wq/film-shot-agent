@@ -1,15 +1,15 @@
-"""Best-effort adapter for the public 33台词 (33tc) subtitle search.
+"""Subtitle index adapter.
 
 Why this exists
 ---------------
 Web search can confirm a famous quote, but it rarely knows the timestamp and it can
-mis-attribute a line. 33台词 indexes subtitle files, so one query returns the film,
-the exact timecode, the original line, the Chinese translation and the poster.
+mis-attribute a line. A subtitle index lets one query return the film, the exact
+timecode, the original line, the Chinese translation and the poster.
 
-This is an *unofficial* endpoint used by app.33tc.net. It is used one short quote at
-a time for personal research only: no bulk crawling, no local subtitle corpus, and no
-video URLs are exposed. Any failure returns an empty list so callers can fall back to
-web search. Results are cached in memory for a few minutes to avoid repeat requests.
+Usage is deliberately narrow: one short quote at a time, for personal research only.
+No bulk crawling, no local subtitle corpus, and no video URLs are exposed. Any
+failure returns an empty list so callers can fall back to web search. Results are
+cached in memory for a few minutes to avoid repeat requests.
 """
 
 from __future__ import annotations
