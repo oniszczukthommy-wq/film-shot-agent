@@ -259,7 +259,7 @@ curl -o data/library/subs/TOS-CH.srt https://download.blender.org/demo/movies/To
 - [`docs/问片验收-第1轮.md`](docs/问片验收-第1轮.md) — 第一轮 10 条真实问题的结果与修复
 - [`docs/问片验收-第2轮.md`](docs/问片验收-第2轮.md) — 第二轮 10 条：9 命中 / 1 部分 / 0 错误，平均 52 秒
 - [`docs/问片验收-第3轮.md`](docs/问片验收-第3轮.md) — 接入字幕索引：给台词直接出片名 + 时间点 + 双语台词 + 海报
-- [`docs/设计取舍.md`](docs/设计取舍.md) — 为什么这么做，以及借了什么、没借什么
+- [`docs/设计取舍.md`](docs/设计取舍.md) — 为什么这么做，哪些刻意不做
 - [`docs/后端自查.md`](docs/后端自查.md) — 全路由 + 恶意输入 + 并发走查，已知边界都在这里
 - [`docs/面试讲解.md`](docs/面试讲解.md) — 90 秒演示脚本 + 常见追问
 
