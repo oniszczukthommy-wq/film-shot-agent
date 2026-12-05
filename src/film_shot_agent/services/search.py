@@ -1,7 +1,7 @@
 """Shot filtering, faceted counts and the path-encoded query language.
 
 Query state lives in the URL as `/browse/<key>/<value>/<key>/<value>/…`, mirroring the
-shareable-URL model used by the reference sites: any search can be pasted back and replayed.
+shareable-URL model: any search can be pasted back and replayed.
 """
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 """Line search with surrounding context and highlight spans.
 
-The reference product's core reading experience: every hit is a line, but you decide
+The reading experience: every hit is a line, but you decide
 whether it means anything by the two lines around it. So a search never returns a bare
 string — it returns the line plus its neighbours and the exact match offsets.
 """
